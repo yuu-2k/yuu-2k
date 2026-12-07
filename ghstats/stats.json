@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:51:05.775151173Z",
-  "collected_at": "2026-12-06T11:51:04.034850937Z",
+  "generated_at": "2026-12-07T13:18:20.774596516Z",
+  "collected_at": "2026-12-07T13:18:18.575588359Z",
   "login": "yuu-2k",
   "totals": {
     "repos": 4,
@@ -140,14 +140,14 @@
     },
     {
       "channel": "clones",
-      "count": 167,
+      "count": 152,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "clones",
-      "count": 241,
+      "count": 258,
       "window": "since:2026-10-28",
       "reliability": "observed"
     },
@@ -176,10 +176,6 @@
     {
       "channel": "clones",
       "weeks": [
-        {
-          "start": "2026-06-08",
-          "count": 0
-        },
         {
           "start": "2026-06-15",
           "count": 0
@@ -278,14 +274,14 @@
         },
         {
           "start": "2026-11-30",
-          "count": 66
+          "count": 83
+        },
+        {
+          "start": "2026-12-07",
+          "count": 0
         }
       ],
       "days": [
-        {
-          "day": "2026-11-09",
-          "count": 0
-        },
         {
           "day": "2026-11-10",
           "count": 1
@@ -392,6 +388,10 @@
         },
         {
           "day": "2026-12-06",
+          "count": 17
+        },
+        {
+          "day": "2026-12-07",
           "count": 0
         }
       ]
@@ -399,10 +399,6 @@
     {
       "channel": "views",
       "weeks": [
-        {
-          "start": "2026-06-08",
-          "count": 0
-        },
         {
           "start": "2026-06-15",
           "count": 0
@@ -502,13 +498,13 @@
         {
           "start": "2026-11-30",
           "count": 0
+        },
+        {
+          "start": "2026-12-07",
+          "count": 0
         }
       ],
       "days": [
-        {
-          "day": "2026-11-09",
-          "count": 0
-        },
         {
           "day": "2026-11-10",
           "count": 0
@@ -615,6 +611,10 @@
         },
         {
           "day": "2026-12-06",
+          "count": 0
+        },
+        {
+          "day": "2026-12-07",
           "count": 0
         }
       ]
