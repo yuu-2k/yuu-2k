@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T18:06:53.851502503Z",
-  "collected_at": "2026-12-12T18:06:51.911685326Z",
+  "generated_at": "2026-12-13T17:35:46.332039303Z",
+  "collected_at": "2026-12-13T17:35:44.552926061Z",
   "login": "yuu-2k",
   "totals": {
     "repos": 4,
@@ -140,7 +140,7 @@
     },
     {
       "channel": "clones",
-      "count": 170,
+      "count": 151,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
@@ -283,10 +283,6 @@
       ],
       "days": [
         {
-          "day": "2026-11-15",
-          "count": 0
-        },
-        {
           "day": "2026-11-16",
           "count": 0
         },
@@ -392,6 +388,10 @@
         },
         {
           "day": "2026-12-12",
+          "count": 0
+        },
+        {
+          "day": "2026-12-13",
           "count": 0
         }
       ]
@@ -506,10 +506,6 @@
       ],
       "days": [
         {
-          "day": "2026-11-15",
-          "count": 0
-        },
-        {
           "day": "2026-11-16",
           "count": 0
         },
@@ -615,6 +611,10 @@
         },
         {
           "day": "2026-12-12",
+          "count": 0
+        },
+        {
+          "day": "2026-12-13",
           "count": 0
         }
       ]
