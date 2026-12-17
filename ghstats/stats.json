@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T14:19:35.771723744Z",
-  "collected_at": "2026-12-16T14:19:33.092606239Z",
+  "generated_at": "2026-12-17T09:45:40.122567663Z",
+  "collected_at": "2026-12-17T09:45:37.343543168Z",
   "login": "yuu-2k",
   "totals": {
     "repos": 4,
@@ -140,27 +140,27 @@
     },
     {
       "channel": "clones",
-      "count": 175,
+      "count": 192,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "clones",
-      "count": 378,
+      "count": 402,
       "window": "since:2026-10-28",
       "reliability": "observed"
     },
     {
       "channel": "views",
-      "count": 0,
+      "count": 4,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "views",
-      "count": 61,
+      "count": 65,
       "window": "since:2026-10-28",
       "reliability": "observed"
     },
@@ -278,14 +278,10 @@
         },
         {
           "start": "2026-12-14",
-          "count": 22
+          "count": 46
         }
       ],
       "days": [
-        {
-          "day": "2026-11-19",
-          "count": 1
-        },
         {
           "day": "2026-11-20",
           "count": 1
@@ -392,6 +388,10 @@
         },
         {
           "day": "2026-12-16",
+          "count": 24
+        },
+        {
+          "day": "2026-12-17",
           "count": 0
         }
       ]
@@ -501,14 +501,10 @@
         },
         {
           "start": "2026-12-14",
-          "count": 0
+          "count": 4
         }
       ],
       "days": [
-        {
-          "day": "2026-11-19",
-          "count": 0
-        },
         {
           "day": "2026-11-20",
           "count": 0
@@ -615,6 +611,10 @@
         },
         {
           "day": "2026-12-16",
+          "count": 4
+        },
+        {
+          "day": "2026-12-17",
           "count": 0
         }
       ]
